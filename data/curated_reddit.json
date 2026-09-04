@@ -1,0 +1,99 @@
+{
+  "_nota": "Recomendaciones que en el hilo estan en prosa dentro de un comentario y no se pueden sacar con una expresion regular. Transcritas a mano desde data/reddit_threads.json; cada bloque cita a su autor. Solo se recogen menciones EN POSITIVO: cuando alguien dice que un episodio no hace falta, no se anota.",
+  "bloques": [
+    {
+      "thread": "2057tg",
+      "author": "u/FletchTheTrainer",
+      "label": "Anadidos por un comentarista al hilo de esenciales",
+      "titles": [
+        {"title": "Prisoners of Love", "reason": "Establece el personaje del Ice King"},
+        {"title": "His Hero", "reason": "Presenta a Billy, necesario para la trama del Lich"},
+        {"title": "Beautopia", "reason": "Continua la trama de Susan Strong"},
+        {"title": "Sky Witch", "reason": "Marceline recupera a Hambo"},
+        {"title": "Memory of a Memory", "reason": "Prepara Sky Witch"},
+        {"title": "Play Date", "reason": "Desarrollo de Finn y cierre de la subtrama de Joshua"},
+        {"title": "The Pit", "reason": "Desarrollo de Finn y cierre de la subtrama de Joshua"},
+        {"title": "Blade of Grass", "reason": "Finn consigue el brazo-espada maldito"},
+        {"title": "Rattleballs", "reason": "Desarrollo de Finn"},
+        {"title": "James", "reason": "Puede tener efecto a largo plazo"},
+        {"title": "Root Beer Guy", "reason": "Puede tener efecto a largo plazo"},
+        {"title": "Another Five More Short Graybles", "reason": "El unico Graybles significativo: Lemongrab se come a su hermano"}
+      ]
+    },
+    {
+      "thread": "2057tg",
+      "author": "u/MrPetrikov",
+      "label": "Anadidos por un comentarista al hilo de esenciales",
+      "titles": [
+        {"title": "Mortal Folly", "reason": "Trama de Bubblegum y el Lich"},
+        {"title": "Mortal Recoil", "reason": "Trama de Bubblegum y el Lich"},
+        {"title": "Too Young", "reason": "Trama de Bubblegum y el Lich"},
+        {"title": "Jake the Dog", "reason": "Trama de Bubblegum y el Lich"},
+        {"title": "Finn the Human", "reason": "Trama de Bubblegum y el Lich"},
+        {"title": "It Came from the Nightosphere", "reason": "Subtrama de Simon y Marceline"},
+        {"title": "Return to the Nightosphere", "reason": "Subtrama de Simon y Marceline (citado como 'Back to the Nightosphere')"},
+        {"title": "Simon & Marcy", "reason": "Subtrama de Simon y Marceline"},
+        {"title": "Betty", "reason": "Subtrama de Simon y Marceline"},
+        {"title": "I Remember You", "reason": "Subtrama de Simon y Marceline"},
+        {"title": "Too Old", "reason": "Arco de Lemongrab"},
+        {"title": "You Made Me", "reason": "Arco de Lemongrab"},
+        {"title": "Lemonhope Part One", "reason": "Arco de Lemongrab"},
+        {"title": "Lemonhope Part Two", "reason": "Arco de Lemongrab"},
+        {"title": "What Was Missing", "reason": "Episodio suelto imprescindible"},
+        {"title": "Fionna and Cake", "reason": "Episodio suelto imprescindible"},
+        {"title": "Thank You", "reason": "Episodio suelto imprescindible"},
+        {"title": "Incendium", "reason": "Arco de Flame Princess"},
+        {"title": "Burning Low", "reason": "Arco de Flame Princess, su favorito"}
+      ]
+    },
+    {
+      "thread": "2057tg",
+      "author": "usuario borrado",
+      "label": "Anadido por un comentarista al hilo de esenciales",
+      "titles": [
+        {"title": "I Remember You", "reason": "Bastante importante"}
+      ]
+    },
+    {
+      "thread": "1oejz87",
+      "author": "u/Single-Purpose-7608",
+      "label": "Episodios del arco de Lumpy Space Princess",
+      "titles": [
+        {"title": "Trouble in Lumpy Space", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "The Monster", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "Gotcha!", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "Bad Timing", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "Princess Day", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "Be Sweet", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "The Prince Who Wanted Everything", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "Summer Showers", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "Bad Jubies", "reason": "Arco de Lumpy Space Princess"},
+        {"title": "Happy Warrior", "reason": "Arco de Lumpy Space Princess (Elements, parte 6)"}
+      ]
+    },
+    {
+      "thread": "ophfb8",
+      "author": "u/noodle-kid y comentaristas",
+      "label": "Arco de Bubblegum y Marceline",
+      "titles": [
+        {"title": "Princess Day", "reason": "Interaccion entre Bubblegum y Marceline (anadido en comentarios)"}
+      ]
+    }
+  ],
+  "miniseries": {
+    "_nota": "Los rangos de episodio son los que da el propio hilo ge52c8, en numeracion de emision (la de IMDb), y se han verificado contra los titulos.",
+    "Stakes": {"season": 7, "from": 6, "to": 13},
+    "Islands": {"season": 8, "from": 20, "to": 27},
+    "Elements": {"season": 9, "from": 2, "to": 9}
+  },
+  "miniseries_mentions": [
+    {"thread": "ophfb8", "name": "Stakes", "reason": "Miniserie citada entera en el arco de Bubblegum y Marceline"},
+    {"thread": "ophfb8", "name": "Elements", "reason": "Miniserie citada entera en el arco de Bubblegum y Marceline"}
+  ],
+  "fuera_de_serie": [
+    {"title": "Obsidian", "motivo": "Especial de Distant Lands, no es un episodio de la serie"},
+    {"title": "Together Again", "motivo": "Especial de Distant Lands"},
+    {"title": "Wizard City", "motivo": "Especial de Distant Lands"},
+    {"title": "BMO", "motivo": "Especial de Distant Lands"}
+  ]
+}
