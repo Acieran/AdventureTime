@@ -1,9 +1,9 @@
 # Adventure Time Guide
 
-All 280 episodes of the series with the score from three different rating systems, all brought
-onto the same scale out of 5, and the recommendations of five r/adventuretime lists with the
-reason for each one. Each episode brings inside it the Ooo chronology passages that rest on
-it, so you can see what story it adds without going anywhere.
+The guide covers all 280 episodes, bringing scores from three rating systems onto a common
+five-point scale, alongside recommendations from five r/adventuretime lists and the reason
+for each. Each episode includes the Ooo chronology passages it draws on, so you can see what
+story it adds without leaving the guide.
 
 The interactive page is in `web/index.html`, which opens directly in the browser without a
 server. The same data in text form is in `data/episodes.tsv`, `data/episodes.csv` and
